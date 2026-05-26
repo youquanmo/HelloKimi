@@ -28,7 +28,7 @@ STREAM_INTERVAL_MS = "20"                 # 伪流式逐字符间隔；0 = 一�
 # 然后将返回的 id 填入下方（请勿留空以避免部署失败）。
 [[kv_namespaces]]
 binding = "KIMI_KV"
-id      = "YOUR_KV_NAMESPACE_ID"          # ← 请替换为你自己的 KV id
+id      = "3e8a801453334d4281c619acd444106a"          # ← 请替换为你自己的 KV id
 
 # ---- 可选：绑定自有域名（取消注释并修改）----
 # [[routes]]
